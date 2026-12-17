@@ -80,4 +80,4 @@
 ```
 Перезапускаем WlanPi и радуемся жизни:
 
-![](./images/ru_domain.PNG)
+![RU Domain](./images/ru_domain.png)
